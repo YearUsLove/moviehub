@@ -1,0 +1,9 @@
+ru/moviehub/model/Movie.class
+ru/moviehub/storage/MoviesStore.class
+ru/moviehub/server/MovieByIdHandler.class
+ru/moviehub/server/BaseHttpHandler.class
+ru/moviehub/server/MovieHubServer.class
+ru/moviehub/server/MoviesHandler.class
+ru/moviehub/model/ErrorResponse.class
+ru/moviehub/MovieHubApp.class
+ru/moviehub/storage/InMemoryMoviesStore.class

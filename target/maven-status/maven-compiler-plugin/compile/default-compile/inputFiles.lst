@@ -1,0 +1,9 @@
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/MovieHubApp.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/model/ErrorResponse.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/model/Movie.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/server/BaseHttpHandler.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/server/MovieByIdHandler.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/server/MovieHubServer.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/server/MoviesHandler.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/storage/InMemoryMoviesStore.java
+/Users/yaroslavpetrunin/moviehub-new/src/main/java/ru/moviehub/storage/MoviesStore.java
